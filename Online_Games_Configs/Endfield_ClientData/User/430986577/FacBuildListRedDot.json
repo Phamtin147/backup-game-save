@@ -1,0 +1,20 @@
+{
+  "intData": {},
+  "longData": {},
+  "floatData": {},
+  "boolData": {
+    "FacBuildListRedDotlog_connector": {
+      "value": true,
+      "timestamp": -1
+    },
+    "FacBuildListRedDotlog_splitter": {
+      "value": true,
+      "timestamp": -1
+    },
+    "FacBuildListRedDotlog_converger": {
+      "value": true,
+      "timestamp": -1
+    }
+  },
+  "stringData": {}
+}

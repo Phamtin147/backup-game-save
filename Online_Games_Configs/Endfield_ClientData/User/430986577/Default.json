@@ -1,0 +1,970 @@
+{
+  "intData": {
+    "SEASONTOWER_CHECKED_WEEK": {
+      "value": 701,
+      "timestamp": -1
+    },
+    "new_activity_day_activity_stamina_refund_special_v1d6": {
+      "value": -2147483644,
+      "timestamp": -1
+    },
+    "selected_general_ability": {
+      "value": 0,
+      "timestamp": -1
+    },
+    "new_activity_day_activity_stamina_refund_1d6d2": {
+      "value": -2147483641,
+      "timestamp": -1
+    },
+    "WONDER_BUILD_AREA_LEVEL": {
+      "value": 1,
+      "timestamp": -1
+    },
+    "WONDER_BUILD_AREA_STAGE": {
+      "value": 3,
+      "timestamp": -1
+    },
+    "FAC_BP_LAST_TAB_INDEX": {
+      "value": 2,
+      "timestamp": -1
+    }
+  },
+  "longData": {},
+  "floatData": {},
+  "boolData": {
+    "activity_push_legacy_bubble_migrated_v1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_checkin_jsspsi": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_checkin_jsspsi": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_map02_guide_010": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_map02_guide_010": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_high_difficulty_v1d6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_high_difficulty_v1d6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_char_trial_v1d6_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_char_trial_v1d6_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_timelimited_inn": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_timelimited_inn": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_timelimited_inn": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_seasontower_0": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_seasontower_0": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_seasontower_0": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_phototaking_carly_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_phototaking_carly_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_phototaking_carly_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_conditional_stage_key_activity_phototaking_carly_3_stage_4": {
+      "value": false,
+      "timestamp": -1
+    },
+    "NewObtainedImportantValuableDepotItemitem_case_wpn_selfselect_bp_7": {
+      "value": false,
+      "timestamp": -1
+    },
+    "clientIsPlayChangeTabInAni_special_1_6_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_timeunlimited_typhoea_archery": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_timeunlimited_typhoea_archery": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_timeunlimited_typhoea_archery": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_puzzle_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_puzzle_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_puzzle_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "NewObtainedImportantValuableDepotItemitem_gacha_introletter_1_6_1": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_weekly_task_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_weekly_task_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_weekly_task_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_conditional_stage_key_activity_phototaking_carly_3_stage_5": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_conditional_stage_key_activity_phototaking_carly_3_stage_6": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_stamina_refund_special_v1d6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_stamina_refund_special_v1d6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_stamina_refund_special_v1d6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_end_tab_seen_key_activity_weekly_task_1_end_end": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_conditional_stage_key_activity_phototaking_carly_3_stage_7": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_complete_task_key_activity_phototaking_carly_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_high_difficulty_indie_group_h08": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_high_difficulty_indie_group_h02": {
+      "value": true,
+      "timestamp": -1
+    },
+    "clientIsPlayChangeTabInAni_rerun_chr_tangtang": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_gambling_dungeon": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_gambling_dungeon": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_intro_mission_key_activity_gambling_dungeon": {
+      "value": true,
+      "timestamp": -1
+    },
+    "2000506930GAMBLE_BATTLE_DRAW_TOAST_DAILY_FLAG_activity_gambling_dungeon": {
+      "value": true,
+      "timestamp": 1793397600
+    },
+    "new_activity_unlock_key_activity_gambling_dungeon": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_gambling_dungeon_gamble_battle_start_challenge_clicked": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_10": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_8": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_4": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_13": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_9": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_14": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_16": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_15": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_12": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_TASK_READ_activity_gambling_dungeon_activity_gambling_dungeon_11": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_high_difficulty_indie_group_h07": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_day_bool_activity_stamina_refund_special_v1d6": {
+      "value": true,
+      "timestamp": 1793656800
+    },
+    "new_activity_key_web_activity_v1d6_ghost": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_web_activity_v1d6_ghost": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_web_activity_v1d6_ghost": {
+      "value": true,
+      "timestamp": -1
+    },
+    "web_activity_first_visit_web_activity_v1d6_ghost": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_checkin_minghe_new_activity_pop_up_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "clientIsPlayChangeTabInAni_special_1_6_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_FIRST_GACHA": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_checkin_minghe": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_checkin_minghe": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_checkin_minghe": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_char_trial_v1d6_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_char_trial_v1d6_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_char_trial_v1d6_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_CharacterGuide_minghe": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_CharacterGuide_minghe": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_CharacterGuide_minghe": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_contingency_contract_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_contingency_contract_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_intro_mission_key_activity_contingency_contract_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_contingency_contract_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_110001": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_110002": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_110101": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_113502": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_110302": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_110601": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_110602": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_110703": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_110802": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_110801": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_111201": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_112801": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_111301": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_111303": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_111001": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_111003": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_112701": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_110403": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_113801": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_113802": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_112901": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_112903": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_110901": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_111602": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_113603": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_113302": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_111703": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_112302": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_112403": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_112402": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_112501": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_character_guideline_CharacterGuide_minghe": {
+      "value": false,
+      "timestamp": -1
+    },
+    "activity_checkin_minghe_new_activity_pop_up_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_checkin_minghe_new_activity_pop_up_4": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TASK_READactivity_contingency_contract_1_task_1_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "2000506930_ContingencySelectTagUnjoinKeyNoTip": {
+      "value": true,
+      "timestamp": -1
+    },
+    "2000506930_ContingencySelectTagPauseCloseNoTip": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_checkin_minghe_new_activity_pop_up_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_checkin_minghe_new_activity_pop_up_7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TASK_READactivity_contingency_contract_1_task_1_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_end_tab_seen_key_web_activity_v1d6_ghost_tab_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_game_entrance_seriesactivity_puzzle_v1d6": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_game_entrance_seriesactivity_puzzle_v1d4": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_game_entrance_seriesactivity_puzzle_v1d1": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_game_entrance_seriesactivity_puzzle_v1d0": {
+      "value": false,
+      "timestamp": -1
+    },
+    "IS_NEW_MILESTONE_NODE_READ_activity_gambling_dungeon_activity_gambling_dungeon_milestone_15": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_MILESTONE_NODE_READ_activity_gambling_dungeon_activity_gambling_dungeon_milestone_14": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_MILESTONE_NODE_READ_activity_gambling_dungeon_activity_gambling_dungeon_milestone_13": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_MILESTONE_NODE_READ_activity_gambling_dungeon_activity_gambling_dungeon_milestone_11": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_MILESTONE_NODE_READ_activity_gambling_dungeon_activity_gambling_dungeon_milestone_12": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_FIRST_ENTER_activity_contingency_contract_1_stage_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_contingency_contract_1_stage_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_113201": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_113402": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_113702": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_113701": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TAG_READ_112303": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TASK_READactivity_contingency_contract_1_task_1_4": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_end_tab_seen_key_activity_gambling_dungeon_tab_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TASK_READactivity_contingency_contract_1_task_1_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_stamina_refund_1d6d2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_stamina_refund_1d6d2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_stamina_refund_1d6d2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_checkin_v1d6_end_new_activity_pop_up_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TASK_READactivity_contingency_contract_1_task_1_7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_CC_NEW_TASK_READactivity_contingency_contract_1_task_1_6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_end_tab_seen_key_activity_timelimited_inn_tab_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_checkin_v1d6_end_new_activity_pop_up_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_end_tab_seen_key_activity_contingency_contract_1_tab_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_checkin_v1d6_end": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_checkin_v1d6_end": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_checkin_v1d6_end": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_day_bool_activity_stamina_refund_1d6d2": {
+      "value": true,
+      "timestamp": 1795608000
+    },
+    "activity_checkin_v1d6_end_new_activity_pop_up_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_checkin_sweetpie_new_activity_pop_up_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_conditional_stage_key_activity_guide_dam_stage_1": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_conditional_stage_key_activity_guide_dam_stage_2": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_conditional_stage_key_activity_guide_dam_stage_3": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_conditional_stage_key_activity_guide_dam_stage_4": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_conditional_stage_key_activity_guide_dam_stage_5": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_checkin_sweetpie": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_checkin_sweetpie": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_checkin_sweetpie": {
+      "value": true,
+      "timestamp": -1
+    },
+    "clientIsPlayChangeTabInAni_special_1_7_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "clientIsPlayChangeTabInAni_rerun_chr_aglina": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_map02_guide_011": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_timelimited_wonder_construct": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_char_trial_v1d7_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_char_trial_v1d7_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_char_trial_v1d7_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_CharacterGuide_sweetpie": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_CharacterGuide_sweetpie": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_CharacterGuide_sweetpie": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingFirstGet-item_port_air_dancer_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_air_dancer_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_checkin_sweetpie_new_activity_pop_up_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_map02_guide_011": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_map02_guide_011": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_guide_wuling_stage_complete_anim_playedactivity_guide_dam_stage_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_guide_wuling_stage_complete_anim_playedactivity_guide_dam_stage_4": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_guide_wuling_stage_complete_anim_playedactivity_guide_dam_stage_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_timelimited_wonder_construct": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_guide_wuling_stage_complete_anim_playedactivity_guide_dam_stage_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_timelimited_wonder_construct": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingFirstGet-item_port_chubby_lung_stone_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_chubby_lung_stone_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingFirstGet-item_port_chubby_lung_balloon_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_chubby_lung_balloon_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingFirstGet-item_port_pear_blossom_bonsai_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_pear_blossom_bonsai_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_rainbow_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_cat_tree_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_signboard_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingFirstGet-item_port_photo_frame_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_photo_frame_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingFirstGet-item_port_jail_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_jail_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_barbecue_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_dg017oven_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_biscuitmountain_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_ugly_paint_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_horse_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_doll_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_crystal_ball_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_microphone_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_dream_bubble_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_stock_board_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_display_stand_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingNew-item_port_mushman_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingFirstGet-item_port_dg017oven_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "DecoBuildingFirstGet-item_port_crystal_ball_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "hide_fac_machine_crafter_mode_switch_pop_up": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_checkin_sweetpie_new_activity_pop_up_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_guide_wuling_stage_complete_anim_playedactivity_guide_dam_stage_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "NewObtainedImportantValuableDepotItemitem_gacha_introletter_1_7_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "foresight_char_growth_entry_read": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_checkin_sweetpie_new_activity_pop_up_4": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_timeunlimited_inn": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_timeunlimited_inn": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_timeunlimited_inn": {
+      "value": true,
+      "timestamp": -1
+    }
+  },
+  "stringData": {
+    "stm_hongs_1Sell_Item_Id": {
+      "value": "item_xiranite_enr_powder",
+      "timestamp": -1
+    },
+    "stm_hongs_2Sell_Item_Id": {
+      "value": "item_copper_enr2_cmpt",
+      "timestamp": -1
+    },
+    "stm_hongs_3Sell_Item_Id": {
+      "value": "item_copper_enr2_cmpt",
+      "timestamp": -1
+    },
+    "stm_tundra_1Sell_Item_Id": {
+      "value": "item_bottled_rec_hp_3",
+      "timestamp": -1
+    },
+    "stm_tundra_2Sell_Item_Id": {
+      "value": "item_proc_battery_3",
+      "timestamp": -1
+    },
+    "stm_tundra_3Sell_Item_Id": {
+      "value": "item_bottled_rec_hp_3",
+      "timestamp": -1
+    },
+    "DATA_PARAM_NAEM": {
+      "value": "",
+      "timestamp": -1
+    }
+  }
+}

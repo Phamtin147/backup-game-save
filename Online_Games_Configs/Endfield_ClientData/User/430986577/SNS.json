@@ -1,0 +1,16 @@
+{
+  "intData": {},
+  "longData": {},
+  "floatData": {},
+  "boolData": {
+    "normal_tab_read": {
+      "value": true,
+      "timestamp": -1
+    },
+    "mission_tab_read": {
+      "value": true,
+      "timestamp": -1
+    }
+  },
+  "stringData": {}
+}

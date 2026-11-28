@@ -1,0 +1,77 @@
+"730"
+{
+	"ChangeNumber"		"0"
+	"OSType"		"-203"
+	"cfg/cs2_preferred_items.txt"
+	{
+		"root"		"0"
+		"size"		"522"
+		"localtime"		"1789800895"
+		"time"		"1789800895"
+		"remotetime"		"1789800895"
+		"sha"		"91cebafbba5388d3a38941cda4601492a6783c13"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"cfg/csgo_saved_item_shuffles.txt"
+	{
+		"root"		"0"
+		"size"		"24"
+		"localtime"		"1562994259"
+		"time"		"1562994258"
+		"remotetime"		"1562994258"
+		"sha"		"c7bdc563982fc4ddddb9e6f8853b298967d858f9"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"cs2_user_convars.vcfg"
+	{
+		"root"		"0"
+		"size"		"3258"
+		"localtime"		"1792895836"
+		"time"		"1792895835"
+		"remotetime"		"1792895835"
+		"sha"		"dc4e1e8b119c37c3dde1dd4c45e4d8be65a5118f"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"cs2_user_keys.vcfg"
+	{
+		"root"		"0"
+		"size"		"77"
+		"localtime"		"1792895836"
+		"time"		"1792895835"
+		"remotetime"		"1698679125"
+		"sha"		"e56a10511df92a9e2ee09b1cd675cad8607c5b9a"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"socache.dt"
+	{
+		"root"		"0"
+		"size"		"58"
+		"localtime"		"1792895831"
+		"time"		"1792895830"
+		"remotetime"		"1792895830"
+		"sha"		"978daa7a6e039ac0e195694138b0d73091070b2c"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"voice_ban.dt"
+	{
+		"root"		"0"
+		"size"		"550"
+		"localtime"		"1784019591"
+		"time"		"1784019590"
+		"remotetime"		"1784019590"
+		"sha"		"1592d86f384a01cf452b9d94a690629e998fd60b"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+}

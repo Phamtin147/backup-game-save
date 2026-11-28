@@ -1,0 +1,41 @@
+"981750"
+{
+	"ChangeNumber"		"0"
+	"OSType"		"0"
+	"CRYSTAR.dat"
+	{
+		"root"		"0"
+		"size"		"4248368"
+		"localtime"		"1621749466"
+		"time"		"1621749465"
+		"remotetime"		"1621749465"
+		"sha"		"6785cc76f9e244ec01bf898f7696f987a2e0ad73"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"CRYSTAR000.dat"
+	{
+		"root"		"0"
+		"size"		"4249184"
+		"localtime"		"1621750391"
+		"time"		"1621750390"
+		"remotetime"		"1621750390"
+		"sha"		"22fc06e50512a8dd324f5244adc54c46f96be00a"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"CRYSTAR_system.dat"
+	{
+		"root"		"0"
+		"size"		"156"
+		"localtime"		"1621749466"
+		"time"		"1621749465"
+		"remotetime"		"1621749465"
+		"sha"		"2bc6b4ea164559bc4a4f269c22acde37be4f02dc"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+}

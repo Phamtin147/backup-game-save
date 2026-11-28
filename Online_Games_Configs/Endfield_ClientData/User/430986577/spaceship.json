@@ -1,0 +1,12 @@
+{
+  "intData": {},
+  "longData": {},
+  "floatData": {},
+  "boolData": {
+    "auto_select_next_sow_box_switch": {
+      "value": true,
+      "timestamp": -1
+    }
+  },
+  "stringData": {}
+}

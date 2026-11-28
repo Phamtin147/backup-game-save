@@ -1,0 +1,35 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	users = 
+	[
+		{
+			flags = 3
+			steamid = 76561199757312790
+		},
+		{
+			flags = 3
+			steamid = 76561198772179857
+		},
+		{
+			flags = 3
+			steamid = 76561198770632599
+		},
+		{
+			flags = 3
+			steamid = 76561199489816799
+		},
+		{
+			flags = 3
+			steamid = 76561198688123918
+		},
+		{
+			flags = 3
+			steamid = 76561198689974112
+		},
+		{
+			flags = 3
+			steamid = 76561198691813036
+		},
+	]
+	player_volume_map = null
+}

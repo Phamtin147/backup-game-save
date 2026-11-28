@@ -1,0 +1,444 @@
+{
+  "intData": {},
+  "longData": {},
+  "floatData": {},
+  "boolData": {
+    "tips_nar_11": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_11": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_sps_7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_equip_6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_18": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_equip_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_9": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_14": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_sps_10": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_bat_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_19": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_14": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_15": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_12": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_weapon_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_17": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_16": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_weapon_4": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_bat_4": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_sps_8": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_sps_12": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_bat_9": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_9": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_gem_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_12": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_bat_19": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_20": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_char_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_social_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_13": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_char_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_10": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_20": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_8": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_29": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_bat_11": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_4": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_cc_7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_cc_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_cc_9": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_24": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_32": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_cc_8": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_cc_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_cc_6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_15": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_22": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_17": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_cc_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_char_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_sps_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_adventure_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_sps_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_34": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_sps_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_33": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_sps_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_21": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_sps_14": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_31": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_sps_9": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_region_9": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_27": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_sps_6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_fac_10": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_bat_26": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_bat_18": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_bat_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_adventure_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_nar_xk_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_adventure_xk_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_adventure_xk_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_worldlevel_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_adventure_xk_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_adventure_xk_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_adventure_xk_4": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_fac_7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_region_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_region_6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_region_7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_fac_8": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_fac_4": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_region_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_28": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_23": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_fac_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_worldlevel_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_fac_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_social_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_13": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_19": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_30": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_fac_9": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_adventure_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_adventure_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_doo_7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_pickup_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "tips_bat_24": {
+      "value": true,
+      "timestamp": -1
+    }
+  },
+  "stringData": {}
+}

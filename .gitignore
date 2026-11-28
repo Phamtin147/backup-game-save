@@ -1,0 +1,10 @@
+# Shader caches, crash dumps, and temporary logs
+*.ushaderprecache
+*.upipelinecache
+*.dmp
+*.tmp
+CrashReportClient/
+Crashes/
+Logs/
+webcache*/
+_PreRestore_Backup*/

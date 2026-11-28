@@ -1,0 +1,36 @@
+{
+  "intData": {},
+  "longData": {},
+  "floatData": {},
+  "boolData": {
+    "IS_NEW_OPENED_POOL_READ_special_1_6_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_OPENED_POOL_READ_standard": {
+      "value": true,
+      "timestamp": -1
+    },
+    "SNAPSHOT_IS_CAMERA_MOVE_MODE": {
+      "value": false,
+      "timestamp": -1
+    },
+    "IS_NEW_OPENED_POOL_READ_rerun_chr_tangtang": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_OPENED_POOL_READ_special_1_6_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_OPENED_POOL_READ_special_1_7_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "IS_NEW_OPENED_POOL_READ_rerun_chr_aglina": {
+      "value": true,
+      "timestamp": -1
+    }
+  },
+  "stringData": {}
+}

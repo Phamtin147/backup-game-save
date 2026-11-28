@@ -1,0 +1,8 @@
+"config"
+{
+	"bindings"
+	{
+		"t"		"+voicerecord"
+		"MOUSE4"		"<unbound>"
+	}
+}
