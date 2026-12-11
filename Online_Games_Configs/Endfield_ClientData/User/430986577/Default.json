@@ -1,7 +1,7 @@
 {
   "intData": {
     "SEASONTOWER_CHECKED_WEEK": {
-      "value": 701,
+      "value": 703,
       "timestamp": -1
     },
     "new_activity_day_activity_stamina_refund_special_v1d6": {
@@ -9,7 +9,7 @@
       "timestamp": -1
     },
     "selected_general_ability": {
-      "value": 0,
+      "value": 4,
       "timestamp": -1
     },
     "new_activity_day_activity_stamina_refund_1d6d2": {
@@ -21,11 +21,15 @@
       "timestamp": -1
     },
     "WONDER_BUILD_AREA_STAGE": {
-      "value": 3,
+      "value": 4,
       "timestamp": -1
     },
     "FAC_BP_LAST_TAB_INDEX": {
-      "value": 2,
+      "value": 1,
+      "timestamp": -1
+    },
+    "new_activity_day_activity_stamina_refund_1d7d1": {
+      "value": -2147483646,
       "timestamp": -1
     }
   },
@@ -913,7 +917,7 @@
       "timestamp": -1
     },
     "NewObtainedImportantValuableDepotItemitem_gacha_introletter_1_7_1": {
-      "value": true,
+      "value": false,
       "timestamp": -1
     },
     "foresight_char_growth_entry_read": {
@@ -935,6 +939,98 @@
     "new_activity_bubble_key_activity_timeunlimited_inn": {
       "value": true,
       "timestamp": -1
+    },
+    "activity_checkin_sweetpie_new_activity_pop_up_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "NewObtainedImportantValuableDepotItemitem_case_wpn_selfselect_bp_1": {
+      "value": false,
+      "timestamp": -1
+    },
+    "NewObtainedImportantValuableDepotItemitem_case_wpn_selfselect_bp_2": {
+      "value": false,
+      "timestamp": -1
+    },
+    "NewObtainedImportantValuableDepotItemitem_case_wpn_selfselect_bp_3": {
+      "value": false,
+      "timestamp": -1
+    },
+    "NewObtainedImportantValuableDepotItemitem_case_wpn_selfselect_bp_4": {
+      "value": false,
+      "timestamp": -1
+    },
+    "NewObtainedImportantValuableDepotItemitem_case_wpn_selfselect_bp_6": {
+      "value": false,
+      "timestamp": -1
+    },
+    "activity_checkin_sweetpie_new_activity_pop_up_6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "activity_checkin_sweetpie_new_activity_pop_up_7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_high_difficulty_v1d7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_high_difficulty_v1d7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_high_difficulty_task_activity_high_difficulty_v1d7activity_high_difficulty_v1d7_stage_3": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_high_difficulty_task_activity_high_difficulty_v1d7activity_high_difficulty_v1d7_stage_1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_high_difficulty_task_activity_high_difficulty_v1d7activity_high_difficulty_v1d7_stage_2": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_intro_mission_key_activity_high_difficulty_v1d7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_high_difficulty_v1d7": {
+      "value": true,
+      "timestamp": -1
+    },
+    "NewObtainedImportantValuableDepotItemitem_case_wpn_selfselect_bp_8": {
+      "value": false,
+      "timestamp": -1
+    },
+    "new_high_difficulty_task_activity_high_difficulty_v1d7activity_high_difficulty_v1d7_stage_6": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_high_difficulty_task_activity_high_difficulty_v1d7activity_high_difficulty_v1d7_stage_5": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_high_difficulty_task_activity_high_difficulty_v1d7activity_high_difficulty_v1d7_stage_4": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_key_activity_stamina_refund_1d7d1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_unlock_key_activity_stamina_refund_1d7d1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_bubble_key_activity_stamina_refund_1d7d1": {
+      "value": true,
+      "timestamp": -1
+    },
+    "new_activity_day_bool_activity_stamina_refund_1d7d1": {
+      "value": true,
+      "timestamp": 1797022800
     }
   },
   "stringData": {
@@ -959,7 +1055,7 @@
       "timestamp": -1
     },
     "stm_tundra_3Sell_Item_Id": {
-      "value": "item_bottled_rec_hp_3",
+      "value": "item_proc_battery_3",
       "timestamp": -1
     },
     "DATA_PARAM_NAEM": {

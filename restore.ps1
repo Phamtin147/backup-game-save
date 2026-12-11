@@ -1,7 +1,9 @@
 param(
     [string]$Game = 'ALL',
     [string]$SteamUserId = '342853789',
-    [string]$BloodySpellPath = 'G:\SteamLibrary\steamapps\common\BloodySpell\SavesDir'
+    [string]$BloodySpellPath = 'G:\SteamLibrary\steamapps\common\BloodySpell\SavesDir',
+    [string]$CodeVein1ConfigPath = 'G:\Games\code vein\CODE VEIN Deluxe Edition\CodeVein\Saved\Config\WinAnvil',
+    [string]$BloodborneDir = 'G:\Games\bb-pc-viet-hoa\Bloodborne-Windows\bbport-windows'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -40,6 +42,16 @@ $jobs = @(
     @{ Group='Stela';        Src='Stela\AppData_Local_Stela'; Dst="$la\Stela" },
     @{ Group='TowerHunter';  Src='Tower_Hunter_Erzas_Trial\AppData_LocalLow_IceSitruuna'; Dst="$u\AppData\LocalLow\IceSitruuna" },
     @{ Group='BloodySpell';  Src='Bloody_Spell\SavesDir'; Dst=$BloodySpellPath },
+    @{ Group='CodeVein1';    Src='Code_Vein_1\Public_Documents_MicrosoftStore_RUNE_CODE_VEIN'; Dst='C:\Users\Public\Documents\MicrosoftStore\RUNE\CODE VEIN [736F444D]' },
+    @{ Group='CodeVein1';    Src='Code_Vein_1\GameDir_Config_WinAnvil'; Dst=$CodeVein1ConfigPath },
+    @{ Group='CodeVein2';    Src='Code_Vein_2\AppData_Local_CodeVein2_SaveGames'; Dst="$la\CodeVein2\Saved\SaveGames" },
+    @{ Group='CodeVein2';    Src='Code_Vein_2\AppData_Local_CodeVein2_Config_Windows'; Dst="$la\CodeVein2\Saved\Config\Windows" },
+    @{ Group='CodeVein2';    Src='Code_Vein_2\Public_Documents_Steam_RUNE_2362060'; Dst='C:\Users\Public\Documents\Steam\RUNE\2362060' },
+    @{ Group='Bloodborne';   Src='Bloodborne_PC\bbport_user_savedata'; Dst=(Join-Path $BloodborneDir 'user\savedata') },
+    @{ Group='Bloodborne';   Src='Bloodborne_PC\bbport_configs'; Dst=$BloodborneDir },
+    @{ Group='TalesOfArise'; Src='Tales_of_Arise\AppData_Local_Tales_of_Arise_SaveGames'; Dst="$la\BANDAI NAMCO Entertainment\Tales of Arise\Saved\SaveGames" },
+    @{ Group='TalesOfArise'; Src='Tales_of_Arise\AppData_Local_Tales_of_Arise_Config'; Dst="$la\BANDAI NAMCO Entertainment\Tales of Arise\Config\WindowsNoEditor" },
+    @{ Group='TalesOfArise'; Src='Tales_of_Arise\Public_Documents_Steam_RUNE_740130'; Dst='C:\Users\Public\Documents\Steam\RUNE\740130' },
     @{ Group='TFD';          Src='Online_Games_Configs\The_First_Descendant_Config\Windows'; Dst="$la\M1\Saved\Config\Windows" },
     @{ Group='Endfield';     Src='Online_Games_Configs\Endfield_ClientData'; Dst="$u\AppData\LocalLow\Gryphline\Endfield\ClientData" },
     @{ Group='CS2';          Src='Steam_Userdata_Configs\730_CS2'; Dst="$steamUser\730" }
@@ -48,19 +60,32 @@ $jobs = @(
 foreach ($j in $jobs) {
     if ($Game -ne 'ALL' -and $j.Group -ne $Game) { continue }
     $srcPath = Join-Path $root $j.Src
-    if (-not (Test-Path $srcPath)) {
+    if (-not (Test-Path -LiteralPath $srcPath)) {
         Write-Host "[SKIP] Missing in repo: $($j.Src)"
         continue
     }
-    if (Test-Path $j.Dst) {
+    if (Test-Path -LiteralPath $j.Dst) {
         $bakDst = Join-Path $preBak ($j.Src -replace '[\\/:]', '_')
         New-Item -ItemType Directory -Force -Path $bakDst | Out-Null
         & robocopy $j.Dst $bakDst /E /COPY:DAT /R:1 /W:1 /NFL /NDL /NJH /NJS /NP | Out-Null
+        # Clear read-only on target Engine.ini before overwrite if applicable
+        $roIni = Join-Path $j.Dst 'Engine.ini'
+        if (Test-Path -LiteralPath $roIni) {
+            $item = Get-Item -LiteralPath $roIni
+            if ($item.IsReadOnly) { $item.IsReadOnly = $false }
+        }
     }
     New-Item -ItemType Directory -Force -Path $j.Dst | Out-Null
     & robocopy $srcPath $j.Dst /E /COPY:DAT /DCOPY:T /R:2 /W:1 /NFL /NDL /NJH /NJS /NP | Out-Null
     if ($LASTEXITCODE -ge 8) { throw "Restore failed ($LASTEXITCODE): $($j.Src) -> $($j.Dst)" }
-    $cnt = (Get-ChildItem -Path $srcPath -Recurse -File).Count
+    # Re-lock Code Vein II Engine.ini (FSR3 Frame Gen) as Read-Only so game won't wipe it
+    if ($j.Group -eq 'CodeVein2' -and $j.Src -match 'Config_Windows') {
+        $cv2Ini = Join-Path $j.Dst 'Engine.ini'
+        if (Test-Path -LiteralPath $cv2Ini) {
+            Set-ItemProperty -LiteralPath $cv2Ini -Name IsReadOnly -Value $true
+        }
+    }
+    $cnt = (Get-ChildItem -LiteralPath $srcPath -Recurse -File).Count
     Write-Host "[OK] $($j.Group) ($cnt files) -> $($j.Dst)"
 }
 
